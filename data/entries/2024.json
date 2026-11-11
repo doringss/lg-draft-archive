@@ -221,13 +221,19 @@
     "hand": "우사우타",
     "school": "동수원초 (수원영통구리틀) - 매향중 - 유신고 - 고려대 (얼리)",
     "draft": "2024년 6라운드 (전체 58번, LG )",
-    "military": "상무 · 2025.05.12 입대 / 2026.11.11 전역 예정",
+    "military": "상무 · 2025.05.12 입대 / 2026.11.11 전역",
     "career": "LG 트윈스 (2024~)",
     "impact": null,
-    "events": [],
+    "events": [
+      {
+        "date": "2026.11.11",
+        "text": "상무 전역 (자료 관리자 확인).",
+        "url": "https://hardhit.ai/teams/twins/military?season=2026"
+      }
+    ],
     "currentLG": true,
     "teamLabel": "LG 트윈스",
-    "serving": true,
+    "serving": false,
     "firstVerified": true,
     "cellLabel": "LG",
     "originalNote": "원본 2512: LG 소속 / LG 1군 출전 표시",
