@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-11-09 09:56 KST",
+  "retrievedAt": "2026-11-16 10:04 KST",
   "scope": "저장된 소속 기준 프로 소속 선수의 KBO 정규시즌 누적 기록",
   "players": [
     {
@@ -275,12 +275,6 @@
       "reason": "누적 경기 감소: 검토 필요"
     },
     {
-      "id": "2020-9",
-      "name": "하현규",
-      "source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=50107",
-      "status": "no_records"
-    },
-    {
       "id": "2020-10",
       "name": "함창건",
       "source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=50108",
@@ -328,12 +322,6 @@
       "source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=51110",
       "status": "failed",
       "reason": "기존 누적 기록 항목 누락"
-    },
-    {
-      "id": "2021-9",
-      "name": "김지용",
-      "source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=51104",
-      "status": "no_records"
     },
     {
       "id": "2021-12",
@@ -437,12 +425,6 @@
       "status": "no_records"
     },
     {
-      "id": "2023-8",
-      "name": "임정균",
-      "source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=53100",
-      "status": "no_records"
-    },
-    {
       "id": "2023-9",
       "name": "권동혁",
       "source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=53168",
@@ -453,13 +435,6 @@
       "name": "허용주",
       "source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=53102",
       "status": "no_records"
-    },
-    {
-      "id": "2023-11",
-      "name": "송대현",
-      "source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=53105",
-      "status": "failed",
-      "reason": "기존 누적 기록 항목 누락"
     },
     {
       "id": "2023-13",
@@ -485,13 +460,6 @@
       "id": "2024-5",
       "name": "손용준",
       "source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=54156",
-      "status": "failed",
-      "reason": "기존 누적 기록 항목 누락"
-    },
-    {
-      "id": "2024-6",
-      "name": "진우영",
-      "source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54148",
       "status": "failed",
       "reason": "기존 누적 기록 항목 누락"
     },
@@ -537,12 +505,6 @@
       "id": "2024-14",
       "name": "심규빈",
       "source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=54108",
-      "status": "no_records"
-    },
-    {
-      "id": "2024-dev0",
-      "name": "오승윤",
-      "source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54105",
       "status": "no_records"
     },
     {
