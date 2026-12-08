@@ -256,18 +256,26 @@
     "hand": "우투좌타",
     "school": "대전신흥초 - 양천중 - 덕수고 - 고려대 (중퇴) - 신안산대",
     "draft": "2026년 6라운드 (전체 58번, LG )",
-    "military": "",
+    "military": "군 복무 중 · 정확한 입대일·전역일 미확인",
     "career": "LG 트윈스 (2026~)",
     "impact": null,
-    "events": [],
+    "events": [
+      {
+        "date": "2026.12.08 확인",
+        "text": "군 입대 명단에서 복무 상태 확인. 정확한 입대일·전역일은 미확인.",
+        "url": "https://www.namu.moe/w/LG%20트윈스/선수단"
+      }
+    ],
     "currentLG": true,
     "teamLabel": "LG 트윈스",
-    "serving": false,
+    "serving": true,
     "firstVerified": true,
     "cellLabel": "LG",
     "originalNote": "원본 2512: LG 소속 / 출전 표시 없음",
     "photoCredit": "KBO",
-    "photoSource": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=56107"
+    "photoSource": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=56107",
+    "militaryChecked": "2026-12-08",
+    "militarySource": "https://www.namu.moe/w/LG%20트윈스/선수단"
   },
   {
     "id": "2026-10",
@@ -481,18 +489,26 @@
     "hand": "우투우타",
     "school": "송정동초 - 무등중 - 광주제일고 - 부산과학기술대",
     "draft": "2026년 11라운드 (전체 108번, LG )",
-    "military": "",
+    "military": "현역 복무 · 정확한 입대일·전역일 미확인",
     "career": "LG 트윈스 (2026~)",
     "impact": null,
-    "events": [],
+    "events": [
+      {
+        "date": "2026.12.08 확인",
+        "text": "군 입대 명단에서 복무 상태 확인. 정확한 입대일·전역일은 미확인.",
+        "url": "https://www.namu.moe/w/LG%20트윈스/2027년/스토브리그"
+      }
+    ],
     "currentLG": true,
     "teamLabel": "LG 트윈스",
-    "serving": false,
+    "serving": true,
     "firstVerified": true,
     "cellLabel": "LG",
     "originalNote": "원본 2512: LG 소속 / 출전 표시 없음",
     "photoCredit": "KBO",
-    "photoSource": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56143"
+    "photoSource": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56143",
+    "militaryChecked": "2026-12-08",
+    "militarySource": "https://www.namu.moe/w/LG%20트윈스/2027년/스토브리그"
   },
   {
     "id": "2026-dev0",

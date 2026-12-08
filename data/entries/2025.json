@@ -122,18 +122,26 @@
     "hand": "우투우타",
     "school": "해남동초(해남군리틀) - 이평중 - 전주고",
     "draft": "2025년 3라운드 (전체 30번, LG )",
-    "military": "",
+    "military": "현역 복무 · 정확한 입대일·전역일 미확인",
     "career": "LG 트윈스 (2025~)",
     "impact": null,
-    "events": [],
+    "events": [
+      {
+        "date": "2026.12.08 확인",
+        "text": "군 입대 명단에서 복무 상태 확인. 정확한 입대일·전역일은 미확인.",
+        "url": "https://www.namu.moe/w/LG%20트윈스/2027년/스토브리그"
+      }
+    ],
     "currentLG": true,
     "teamLabel": "LG 트윈스",
-    "serving": false,
+    "serving": true,
     "firstVerified": true,
     "cellLabel": "LG",
     "originalNote": "원본 2512: LG 소속 / 출전 표시 없음",
     "photoCredit": "KBO",
-    "photoSource": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=55100"
+    "photoSource": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=55100",
+    "militaryChecked": "2026-12-08",
+    "militarySource": "https://www.namu.moe/w/LG%20트윈스/2027년/스토브리그"
   },
   {
     "id": "2025-6",
@@ -213,18 +221,26 @@
     "hand": "우투우타",
     "school": "화정초 - 진흥중 - 전주고",
     "draft": "2025년 5라운드 (전체 44번, LG )",
-    "military": "",
+    "military": "현역 복무 · 정확한 입대일·전역일 미확인",
     "career": "LG 트윈스 (2025~)",
     "impact": null,
-    "events": [],
+    "events": [
+      {
+        "date": "2026.12.08 확인",
+        "text": "군 입대 명단에서 복무 상태 확인. 정확한 입대일·전역일은 미확인.",
+        "url": "https://www.namu.moe/w/LG%20트윈스/2027년/스토브리그"
+      }
+    ],
     "currentLG": true,
     "teamLabel": "LG 트윈스",
-    "serving": false,
+    "serving": true,
     "firstVerified": true,
     "cellLabel": "LG",
     "originalNote": "원본 2512: LG 소속 / 출전 표시 없음",
     "photoCredit": "KBO",
-    "photoSource": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=55160"
+    "photoSource": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=55160",
+    "militaryChecked": "2026-12-08",
+    "militarySource": "https://www.namu.moe/w/LG%20트윈스/2027년/스토브리그"
   },
   {
     "id": "2025-8",
@@ -442,18 +458,26 @@
     "hand": "우투우타",
     "school": "신곡초 - 안산중앙중 - 부천고",
     "draft": "2025년 9라운드 (전체 90번, LG ) · 지명 당시 이름 안시후",
-    "military": "",
+    "military": "현역 복무 · 2026년 입대, 정확한 입대일·전역일 미확인",
     "career": "LG 트윈스 (2025~)",
     "impact": null,
-    "events": [],
+    "events": [
+      {
+        "date": "2026.12.08 확인",
+        "text": "군 입대 명단에서 복무 상태 확인. 정확한 입대일·전역일은 미확인.",
+        "url": "https://www.namu.moe/w/LG%20트윈스/2027년/스토브리그"
+      }
+    ],
     "currentLG": true,
     "teamLabel": "LG 트윈스",
-    "serving": false,
+    "serving": true,
     "firstVerified": true,
     "cellLabel": "LG",
     "originalNote": "원본 2512: LG 소속 / 출전 표시 없음",
     "photoCredit": "KBO",
-    "photoSource": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=55109"
+    "photoSource": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=55109",
+    "militaryChecked": "2026-12-08",
+    "militarySource": "https://www.namu.moe/w/LG%20트윈스/2027년/스토브리그"
   },
   {
     "id": "2025-13",

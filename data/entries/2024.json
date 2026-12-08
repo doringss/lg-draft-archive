@@ -408,18 +408,26 @@
     "hand": "우투우타",
     "school": "화중초 (덕양구리틀) - 신일중 - 야탑고",
     "draft": "2024년 10라운드 (전체 98번, LG )",
-    "military": "",
+    "military": "군 복무 중 · 정확한 입대일·전역일 미확인",
     "career": "LG 트윈스 (2024~)",
     "impact": null,
-    "events": [],
+    "events": [
+      {
+        "date": "2026.12.08 확인",
+        "text": "군 입대 명단에서 복무 상태 확인. 정확한 입대일·전역일은 미확인.",
+        "url": "https://www.namu.moe/w/LG%20트윈스/선수단"
+      }
+    ],
     "currentLG": true,
     "teamLabel": "LG 트윈스",
-    "serving": false,
+    "serving": true,
     "firstVerified": true,
     "cellLabel": "LG",
     "originalNote": "원본 2512: LG 소속 / 출전 표시 없음",
     "photoCredit": "KBO",
-    "photoSource": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=54107"
+    "photoSource": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=54107",
+    "militaryChecked": "2026-12-08",
+    "militarySource": "https://www.namu.moe/w/LG%20트윈스/선수단"
   },
   {
     "id": "2024-14",
